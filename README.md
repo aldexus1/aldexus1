@@ -58,21 +58,6 @@ Model serving, containerization, evaluation harnesses
 
 <div align="center">
 
-### 📊 GitHub Stats
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aldexus1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aldexus1&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=aldexus1&theme=tokyonight&hide_border=true" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
 ![Profile views](https://komarev.com/ghpvc/?username=aldexus1&color=2c5364&style=flat)
 
 </div>
